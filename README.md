@@ -1,0 +1,2 @@
+# Advanced-NLP-Models-for-Technical-University-Information-Chatbot
+Advanced NLP Models for Technical University Information Chatbot is an AI-powered chatbot built using Python, NLTK, and a Feedforward Neural Network. It uses NLP techniques like tokenization, lemmatization, and Bag-of-Words to understand user queries and provide accurate, real-time information on admissions, courses, fees, and campus facilities.
